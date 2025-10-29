@@ -79,6 +79,7 @@ section {
     justify-content: center;
     align-items: stretch;
     flex-direction: row;
+    text-align: center;
 }
 article {
     display: flex;
@@ -89,23 +90,25 @@ article {
     align-items: flex-start;
     background-color: rgb(255, 255, 255);
     flex-wrap: wrap;
+    text-align: center;
 }
 h2 {
     font-size: 60px;
     font-family: "Archivo Black", sans-serif;
 }
 p {
-    margin-left: 30px;
+    padding-bottom: 15px;
+    padding-top: 15px;
 }
 /*FORM*/
 .section-form {
     background-color: white;
     padding: 20px 80px 20px 80px;
-    width: 700px;
+    width: 900px;
     margin: 0px auto;
 }
 .section-form h2 {
-    font-size: 1.5em;
+    font-size: 30px;
     font-weight: bold;
     text-align:left;
     margin-bottom: 16px;
@@ -125,4 +128,23 @@ p {
    width: fit-content;
    border-radius: 8px;
    color:white;
+}
+/*ITEMS*/
+div {
+    display: flex;
+    width:fit-content;
+    padding:20px;
+    border-radius: 12px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    background-color: rgb(255, 255, 255);
+    align-items:flex-start;
+    line-height: 40px;
+    align-items: center;
+       
+}
+img {
+    padding-right: 20px;
 }
